@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Cómo armar un menú sin gluten para tu restaurante – Blog Ale Temporini</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <style>
+.art-hero {
+  background: var(--cream);
+  padding: 72px 32px 64px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1.5px solid rgba(190,22,34,.1);
+}
+.art-hero::before {
+  content: "✦  ✦  ✦  ✦  ✦  ✦  ✦  ✦  ✦  ✦  ✦  ✦";
+  position: absolute; top: 20px; left: 0; right: 0;
+  text-align: center; font-size: 11px; letter-spacing: .5em;
+  color: rgba(190,22,34,.2); pointer-events: none;
+}
+.art-hero::after {
+  content: "✦  ✦  ✦  ✦  ✦  ✦  ✦  ✦  ✦  ✦  ✦  ✦";
+  position: absolute; bottom: 20px; left: 0; right: 0;
+  text-align: center; font-size: 11px; letter-spacing: .5em;
+  color: rgba(190,22,34,.2); pointer-events: none;
+}
+.art-hero .back-link { font-size: 13px; color: var(--red); text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; margin-bottom: 28px; opacity: .75; transition: opacity .2s; }
+.art-hero .back-link:hover { opacity: 1; }
+.art-hero .date { font-size: 12px; color: var(--text-soft); text-transform: uppercase; letter-spacing: .07em; margin-bottom: 16px; }
+.art-hero h1 { font-size: clamp(26px,4vw,52px); color: var(--red); line-height: 1.2; max-width: 740px; margin: 0 auto 20px; }
+.art-hero .lead { font-size: 17px; color: var(--text-soft); max-width: 580px; margin: 0 auto; line-height: 1.7; }
+.art-cover { width: 100%; max-height: 480px; object-fit: cover; display: block; }
+.art-body {
+  background: var(--cream);
+  padding: 72px 32px 96px;
+}
+.art-inner { max-width: 720px; margin: 0 auto; }
+.art-inner h2 { font-size: clamp(20px,2.5vw,28px); color: var(--red); margin: 48px 0 16px; line-height: 1.3; }
+.art-inner h2:first-child { margin-top: 0; }
+.art-inner p { font-size: 15px; color: var(--text-soft); line-height: 1.85; margin-bottom: 20px; }
+.art-inner ul { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px; }
+.art-inner ul li { font-size: 15px; color: var(--text-soft); display: flex; gap: 10px; align-items: flex-start; line-height: 1.6; }
+.art-inner ul li::before { content: "✦"; color: var(--red); font-size: 9px; flex-shrink: 0; margin-top: 6px; }
+.art-tip { background: var(--red); color: var(--cream); border-radius: 16px; padding: 28px 32px; margin: 40px 0; }
+.art-tip p { color: rgba(235,220,198,.9); margin: 0; font-size: 15px; line-height: 1.75; }
+.art-tip strong { color: var(--cream); }
+.art-cta { text-align: center; margin-top: 64px; padding: 52px 32px; background: var(--red); border-radius: 20px; }
+.art-cta h2 { color: var(--cream); font-size: clamp(20px,3vw,32px); margin-bottom: 12px; }
+.art-cta p { color: rgba(235,220,198,.8); font-size: 15px; margin-bottom: 28px; }
+@media(max-width:600px){ .art-body { padding: 48px 20px 72px; } }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="Inicio"><img src="logo-nav.png" height="76" alt="Cursos de Cocina Sin Gluten" style="width:auto;display:block"></a>
+    <nav class="nav-links">
+      <a href="cursos.html">Cursos</a>
+      <a href="sobre-ale.html">Sobre Ale</a>
+      <a href="blog.html" class="active">Blog</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="ingresar.html">Ingresar</a>
+      <a href="registrarse.html">Registrarse</a>
+    </nav>
+    <a href="landing.html" class="btn btn-red nav-cta">Empezá hoy</a>
+    <button class="hamburger" onclick="this.classList.toggle('open');document.getElementById('mobileMenu').classList.toggle('open')" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu">
+    <a href="cursos.html">Cursos</a>
+    <a href="sobre-ale.html">Sobre Ale</a>
+    <a href="blog.html">Blog</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="ingresar.html">Ingresar</a>
+    <a href="registrarse.html">Registrarse</a>
+    <a href="landing.html" class="btn btn-red">Empezá hoy</a>
+  </nav>
+</header>
+<section class="art-hero">
+  <a href="blog.html" class="back-link">← Volver al Blog</a>
+  <p class="date">28 de mayo, 2026 · Para profesionales</p>
+  <h1>Cómo armar un menú sin gluten para tu restaurante sin perder clientes</h1>
+  <p class="lead">Consejos prácticos para incorporar opciones sin gluten que sean rentables y deliciosas.</p>
+</section>
+<img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&q=80" alt="Restaurante sin gluten" class="art-cover"/>
+<section class="art-body">
+  <div class="art-inner">
+    <h2>El mercado celíaco es más grande de lo que pensás</h2>
+    <p>En Argentina, se estima que 1 de cada 100 personas tiene celiaquía diagnosticada. Pero ese número no cuenta a las personas con sensibilidad al gluten no celíaca, ni a quienes eligen una dieta sin gluten por elección. Hoy, ofrecer opciones sin gluten en tu local no es un extra: es una ventaja competitiva real.</p>
+
+    <h2>El error más común: tratar lo sin gluten como "algo aparte"</h2>
+    <p>Muchos restaurantes agregan "una opción sin gluten" al menú como parche: un plato solitario que nadie entiende bien cómo pedir ni el personal sabe preparar. Este enfoque genera desconfianza en el cliente celíaco y no genera más ventas.</p>
+    <p>La estrategia más efectiva es integrar lo sin gluten al menú de manera natural, con preparaciones que sean atractivas para todos los comensales.</p>
+
+    <div class="art-tip">
+      <p><strong>Clave:</strong> Un buen plato sin gluten no se vende como "la opción para celíacos". Se vende como un plato delicioso que además es sin gluten. La diferencia en cómo lo comunicás impacta directamente en las ventas.</p>
+    </div>
+
+    <h2>Pasos concretos para empezar</h2>
+    <ul>
+      <li>Elegí 3 o 4 platos de tu menú actual que se puedan adaptar fácilmente (pastas con harinas alternativas, salsas sin espesantes de trigo, postres con almidones)</li>
+      <li>Capacitá a tu equipo en contaminación cruzada: el cliente celíaco necesita saber que el proceso es seguro, no solo que los ingredientes lo son</li>
+      <li>Marcá claramente en el menú qué opciones son sin gluten, con un símbolo visible</li>
+      <li>Ofrecé pan sin gluten como opción paga: es un diferencial enorme y los clientes lo valoran</li>
+      <li>Contá la historia: "usamos harinas de arroz y mandioca" genera más confianza que solo poner "sin TACC"</li>
+    </ul>
+
+    <h2>¿Es caro incorporar esto?</h2>
+    <p>Las harinas sin gluten tienen un costo mayor que la harina de trigo, sí. Pero el margen en repostería y panadería sin gluten puede ser significativamente mayor: el mercado está dispuesto a pagar más por productos de calidad. La inversión se recupera rápido si la propuesta está bien comunicada.</p>
+
+    <h2>El paso siguiente</h2>
+    <p>Si querés incorporar panadería o repostería sin gluten en tu local con técnica real, mis cursos están pensados también para profesionales gastronómicos. Vas a aprender las bases, las proporciones y los secretos que hacen la diferencia entre un producto "aceptable" y uno que tus clientes van a pedir de nuevo.</p>
+
+    <div class="art-cta">
+      <h2>Formación profesional en cocina sin gluten</h2>
+      <p>Todos mis cursos incluyen acceso de por vida, material descargable y soporte en comunidad.</p>
+      <a href="cursos.html" class="btn btn-hero-cta">Ver todos los cursos →</a>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="footer-nl-banner">
+    <div class="footer-nl-card">
+      <div class="nl-card-left">
+        <p class="nl-eyebrow">✉ Newsletter semanal</p>
+        <h2>Recetas sin gluten<br>directo a tu mail</h2>
+        <p>Más de 12.000 personas ya reciben tips, recetas exclusivas y novedades cada semana. ¡Y es gratis!</p>
+      </div>
+      <div class="nl-card-right">
+        <form class="nl-big-form" onsubmit="return false">
+          <input type="email" placeholder="Tu email aquí..." required/>
+          <button type="submit" class="btn btn-red">Suscribirme gratis →</button>
+        </form>
+        <p class="nl-fine">Sin spam. Podés darte de baja cuando quieras.</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-col"><h5>Cursos</h5><ul><li><a href="cursos.html">Todos los cursos →</a></li></ul></div>
+      <div class="footer-col"><h5>Info</h5><ul><li><a href="sobre-ale.html">Sobre Ale</a></li><li><a href="blog.html">Blog</a></li><li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+      <div class="footer-brand">
+        <img src="logo-footer.png" height="84" alt="Cursos de Cocina Sin Gluten" style="width:auto;display:block">
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="26" height="26"><rect x="2" y="2" width="20" height="20" rx="6" stroke="#ebdcc6" stroke-width="1.8" fill="none"/><circle cx="12" cy="12" r="4.2" stroke="#ebdcc6" stroke-width="1.8" fill="none"/><circle cx="17.2" cy="6.8" r="1.1" fill="#ebdcc6"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 Ale Temporini · Cursos de Cocina Sin Gluten · Todos los derechos reservados</p></div>
+</footer>
+<!-- ADAPTIVE STAR CURSOR -->
+<div id="ax-cursor" style="position:fixed;top:0;left:0;pointer-events:none;z-index:999999;width:28px;height:28px;transform:translate(-50%,-50%);transition:opacity .15s;will-change:transform">
+  <svg id="ax-star" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28">
+    <path id="ax-star-outer" d="M14 2 L15.8 12.2 L26 14 L15.8 15.8 L14 26 L12.2 15.8 L2 14 L12.2 12.2 Z" fill="#be1622"/>
+    <circle id="ax-star-inner" cx="14" cy="14" r="2.2" fill="#ebdcc6"/>
+  </svg>
+</div>
+<script>
+(function(){
+  var cur = document.getElementById('ax-cursor');
+  var outer = document.getElementById('ax-star-outer');
+  var inner = document.getElementById('ax-star-inner');
+
+  function getBg(el){
+    var node = el;
+    while(node && node.nodeType === 1){
+      var bg = window.getComputedStyle(node).backgroundColor;
+      if(bg && bg !== 'rgba(0, 0, 0, 0)' && bg !== 'transparent') return bg;
+      node = node.parentElement;
+    }
+    return 'rgb(255,255,255)';
+  }
+
+  function luminance(rgb){
+    var m = rgb.match(/[\d.]+/g);
+    if(!m || m.length < 3) return 1;
+    return [+m[0],+m[1],+m[2]].reduce(function(acc,c,i){
+      var v = c/255;
+      v = v <= 0.03928 ? v/12.92 : Math.pow((v+0.055)/1.055,2.4);
+      return acc + v * [0.2126,0.7152,0.0722][i];
+    }, 0);
+  }
+
+  document.addEventListener('mousemove', function(e){
+    cur.style.left = e.clientX + 'px';
+    cur.style.top  = e.clientY + 'px';
+    cur.style.opacity = '1';
+    // hide cursor element so elementFromPoint sees what's under it
+    cur.style.visibility = 'hidden';
+    var el = document.elementFromPoint(e.clientX, e.clientY);
+    cur.style.visibility = 'visible';
+    if(!el) return;
+    var lum = luminance(getBg(el));
+    if(lum < 0.35){
+      // dark background → light star
+      outer.setAttribute('fill','#ffffff');
+      inner.setAttribute('fill','rgba(190,22,34,.6)');
+    } else if(lum < 0.70){
+      // mid tone (cream) → red star
+      outer.setAttribute('fill','#be1622');
+      inner.setAttribute('fill','#ebdcc6');
+    } else {
+      // light background → red star
+      outer.setAttribute('fill','#be1622');
+      inner.setAttribute('fill','#ebdcc6');
+    }
+  });
+
+  document.addEventListener('mouseleave', function(){ cur.style.opacity='0'; });
+})();
+</script>
+</body>
+</html>

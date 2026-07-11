@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Cursos de Cocina Sin Gluten – Ale Temporini</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <style>
+    /* ─── HOME HERO ─── */
+    .hero { background: var(--cream); padding: 72px 32px 72px; }
+    .hero-inner {
+      max-width: 1060px; margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 400px;
+      gap: 56px;
+      align-items: center;
+    }
+    .hero-text { text-align: left; }
+    .hero h1 { font-size: clamp(32px,4.5vw,58px); color: var(--red); margin: 18px 0 18px; }
+    .hero-desc { font-size: 15px; color: var(--text-soft); max-width: 400px; margin-bottom: 32px; line-height: 1.7; }
+    .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; justify-content: flex-start; }
+    .hero-carousel-col { display: flex; justify-content: center; align-items: stretch; }
+
+    /* ─── FEATURES ─── */
+    .features { background: var(--white); padding: 72px 32px; }
+    .features-grid { display: flex; flex-direction: column; align-items: center; gap: 52px; max-width: 900px; margin: 0 auto; }
+    .feat { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; max-width: 240px; }
+    .feat-icon { color: var(--red); width: 88px; height: 88px; display: flex; align-items: center; justify-content: center; }
+    .feat-icon svg { width: 88px; height: 88px; }
+    .feat strong { font-size: 16px; font-weight: 700; color: var(--red); display: block; }
+    .feat span { font-size: 13px; color: var(--text-soft); }
+
+    /* ─── COURSES ─── */
+    .courses-sec { background: var(--cream); padding: 80px 32px; }
+    .courses-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; max-width: 960px; margin: 40px auto 0; }
+
+    /* ─── TESTIMONIALS ─── */
+    .testimonials { background: var(--red); padding: 80px 32px; }
+    .testimonials h2 { color: var(--white); font-size: clamp(24px,3vw,36px); text-align: center; margin-bottom: 40px; }
+    .testi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 880px; margin: 0 auto; }
+    .testi-card { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25); border-radius: 12px; padding: 26px; }
+    .stars { display: flex; gap: 4px; margin-bottom: 14px; }
+    .testi-text { font-size: 14px; color: rgba(255,255,255,.9); line-height: 1.75; font-style: italic; margin-bottom: 16px; }
+    .testi-author strong { display: block; font-size: 14px; font-weight: 600; color: var(--white); }
+    .testi-author span { font-size: 12px; color: rgba(255,255,255,.6); }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) { .courses-grid { grid-template-columns: 1fr 1fr; } .testi-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 640px) {
+      .hero { padding: 48px 20px 52px; }
+      .hero-inner { grid-template-columns: 1fr !important; gap: 36px !important; }
+      .hero-text { text-align: center; }
+      .hero-btns { justify-content: center !important; }
+      .hero-carousel-col { max-width: 360px; margin: 0 auto; width: 100%; }
+      .feat-icon { width: 68px !important; height: 68px !important; }
+      .feat-icon svg { width: 68px !important; height: 68px !important; }
+      .features-grid { gap: 36px !important; }
+      .features { padding: 56px 20px; }
+      .courses-sec, .testimonials { padding: 56px 20px; }
+      .courses-grid { grid-template-columns: 1fr; max-width: 400px; margin-left: auto; margin-right: auto; }
+    }
+    @media (min-width: 768px) { .features-grid { flex-direction: row; justify-content: center; gap: 60px; } }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="site-header">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="Inicio">
+      <img src="logo-nav.png" height="76" alt="Cursos de Cocina Sin Gluten" style="width:auto;display:block">
+    </a>
+    <nav class="nav-links">
+      <a href="cursos.html">Cursos</a>
+      <a href="sobre-ale.html">Sobre Ale</a>
+      <a href="blog.html">Blog</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="ingresar.html">Ingresar</a>
+      <a href="registrarse.html">Registrarse</a>
+    </nav>
+    <a href="landing.html" class="btn btn-red nav-cta">Empezá hoy</a>
+    <button class="hamburger" onclick="this.classList.toggle('open');document.getElementById('mobileMenu').classList.toggle('open')" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu">
+    <a href="cursos.html">Cursos</a>
+    <a href="sobre-ale.html">Sobre Ale</a>
+    <a href="blog.html">Blog</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="ingresar.html">Ingresar</a>
+    <a href="registrarse.html">Registrarse</a>
+    <a href="landing.html" class="btn btn-red">Empezá hoy</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <!-- Text -->
+    <div class="hero-text">
+      <span class="badge">sin gluten – 100% online</span>
+      <h1>Aprendé a cocinar sin gluten desde casa</h1>
+      <p class="hero-desc">Cursos online para celíacos, emprendedores y restaurantes.<br/>Aprendé con Ale Temporini y transformá tu cocina.</p>
+      <div class="hero-btns">
+        <a href="cursos.html" class="btn btn-red">Ver cursos</a>
+        <a href="sobre-ale.html" class="btn btn-outline">Conocé más</a>
+      </div>
+    </div>
+    <!-- Carousel -->
+    <div class="hero-carousel-col">
+      <style>
+        .crs-wrap {
+          position: relative;
+          width: 100%;
+          aspect-ratio: 3/4;
+          overflow: hidden;
+          border-radius: 20px;
+          background: #1a0406;
+          box-shadow: 0 20px 60px rgba(190,22,34,.22), 0 4px 18px rgba(0,0,0,.14);
+        }
+        .crs-slide {
+          position: absolute;
+          inset: 0;
+          opacity: 0;
+          transition: opacity .9s ease;
+        }
+        .crs-slide.crs-active { opacity: 1; }
+        .crs-slide img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          object-position: center;
+          display: block;
+        }
+        .crs-btn {
+          position: absolute;
+          top: 50%; transform: translateY(-50%);
+          background: rgba(235,220,198,.18);
+          border: 1.5px solid rgba(235,220,198,.35);
+          color: #ebdcc6;
+          width: 38px; height: 38px;
+          border-radius: 50%;
+          font-size: 16px;
+          cursor: pointer;
+          display: flex; align-items: center; justify-content: center;
+          transition: background .2s, transform .2s;
+          backdrop-filter: blur(4px);
+          z-index: 10;
+        }
+        .crs-btn:hover { background: rgba(235,220,198,.35); transform: translateY(-50%) scale(1.1); }
+        .crs-btn.prev { left: 12px; }
+        .crs-btn.next { right: 12px; }
+        .crs-dots {
+          position: absolute;
+          bottom: 14px; left: 0; right: 0;
+          display: flex; justify-content: center; gap: 7px;
+          z-index: 10;
+        }
+        .crs-dot {
+          width: 7px; height: 7px;
+          border-radius: 50%;
+          background: rgba(235,220,198,.4);
+          border: none; cursor: pointer;
+          transition: background .3s, transform .3s;
+          padding: 0;
+        }
+        .crs-dot.crs-active { background: #ebdcc6; transform: scale(1.35); }
+      </style>
+      <div class="crs-wrap" id="crsWrap">
+          <div class="crs-slide crs-active"><img src="ALFAJOR%20DE%20ALMENDRA.jpeg" alt="Alfajor de Almendra"/></div>
+          <div class="crs-slide"><img src="PEPAS(1).jpeg" alt="Pepas Sin Gluten"/></div>
+          <div class="crs-slide"><img src="TARTA%20DE%20COCO%20.jpeg" alt="Tarta de Coco"/></div>
+          <div class="crs-slide"><img src="ALFAJOR%20MARPLATENSE.jpeg" alt="Alfajor Marplatense"/></div>
+          <div class="crs-slide"><img src="CARROT(1).jpeg" alt="Carrot Cake"/></div>
+        <button class="crs-btn prev" onclick="crsMove(-1)" aria-label="Anterior">&#8592;</button>
+        <button class="crs-btn next" onclick="crsMove(1)" aria-label="Siguiente">&#8594;</button>
+        <div class="crs-dots">
+          <button class="crs-dot crs-active" onclick="crsGoTo(0)" aria-label="Slide 1"></button>
+          <button class="crs-dot" onclick="crsGoTo(1)" aria-label="Slide 2"></button>
+          <button class="crs-dot" onclick="crsGoTo(2)" aria-label="Slide 3"></button>
+          <button class="crs-dot" onclick="crsGoTo(3)" aria-label="Slide 4"></button>
+          <button class="crs-dot" onclick="crsGoTo(4)" aria-label="Slide 5"></button>
+        </div>
+      </div>
+      <script>
+      (function(){
+        var cur=0, total=5, timer;
+        var slides=document.querySelectorAll('#crsWrap .crs-slide');
+        var dots=document.querySelectorAll('#crsWrap .crs-dot');
+        function goTo(n){
+          slides[cur].classList.remove('crs-active');
+          dots[cur].classList.remove('crs-active');
+          cur=(n+total)%total;
+          slides[cur].classList.add('crs-active');
+          dots[cur].classList.add('crs-active');
+        }
+        window.crsGoTo=goTo;
+        window.crsMove=function(d){clearInterval(timer);goTo(cur+d);start();};
+        function start(){timer=setInterval(function(){goTo(cur+1);},4500);}
+        start();
+      })();
+      </script>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <div class="features-grid">
+    <div class="feat">
+      <div class="feat-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="165 495 468 441" width="54" height="54">
+  <path style="fill:none;stroke:#ca2a20;stroke-width:4px;stroke-miterlimit:10" d="M370.63,686.8c-.06-3.26-.04-8.13.4-14,4.02-53.58,37.97-122.15,82.46-123.77,14.73-.54,30.59,6.27,39.02,15.13,25.54,26.83-7.8,82.08-82.86,137.77"/>
+  <path style="fill:none;stroke:#ca2a20;stroke-width:4px;stroke-miterlimit:10" d="M247.55,851.45c-5.88-1.67,6.13-34.67,17.04-56.24,12.74-25.17,27-39.5,41.03-54.88,17.94-19.66,27.73-26.05,40.23-26.88,15.34-1.02,30.54,6.75,39.02,15.13,17.81,17.6,5.12,42.42-1.6,56.01-22.39,45.23-68.59,63.45-57.27,83.12,4.69,8.15,16.65,12.04,15.04,13.77-2.43,2.61-33.01-2.71-39.02-15.13-6.55-13.52,18.8-23.95,41.03-54.88,18.99-26.43,25.87-54,21.32-55.45-9.9-3.15-85.31,113.81-97.5,110-2.59-.81-1.67-6.87.4-14,12.18-16.11,28.81-39.88,45.24-70.14,4.33-7.98,14.31-26.35,12.43-26.98-4.44-1.48-66.76,99.57-77.38,96.56Z"/>
+</svg>
+      </div>
+      <div><strong>+30.000 alumnos</strong><span>Comunidad activa de cocineros</span></div>
+    </div>
+    <div class="feat">
+      <div class="feat-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="696 499.5 468 441" width="54" height="54">
+  <circle style="fill:none;stroke:#ca2a20;stroke-width:4px;stroke-miterlimit:10" cx="930" cy="720" r="108"/>
+  <path style="fill:none;stroke:#ca2a20;stroke-width:4px;stroke-miterlimit:10" d="M849,792c11.78-12.46,23.56-24.93,35.35-37.39"/>
+  <path style="fill:none;stroke:#ca2a20;stroke-width:4px;stroke-miterlimit:10" d="M975,675l31.5-31.5"/>
+  <path style="fill:none;stroke:#ca2a20;stroke-width:4px;stroke-miterlimit:10" d="M930,675v117"/>
+  <path style="fill:none;stroke:#cb291f;stroke-width:4px;stroke-miterlimit:10" d="M884.35,736.61c-3.1,1.98-1.73,9.27,0,18,2.55,12.89,3.92,19.81,9,27,10.61,15.03,31.4,22.75,36,18,.44-.45,1.22-1.53,0-9-1.44-8.79-2.84-17.33-9-27-5.18-8.13-10.79-12.45-18-18-7.39-5.69-14.55-11.2-18-9Z"/>
+  <path style="fill:none;stroke:#cb291f;stroke-width:4px;stroke-miterlimit:10" d="M884.35,688.05c-3.1,1.98-1.73,9.27,0,18,2.55,12.89,3.92,19.81,9,27,10.61,15.03,31.4,22.75,36,18,.44-.45,1.22-1.53,0-9-1.44-8.79-2.84-17.33-9-27-5.18-8.13-10.79-12.45-18-18-7.39-5.69-14.55-11.2-18-9Z"/>
+  <path style="fill:none;stroke:#cb291f;stroke-width:4px;stroke-miterlimit:10" d="M884.35,639.5c-3.1,1.98-1.73,9.27,0,18,2.55,12.89,3.92,19.81,9,27,10.61,15.03,31.4,22.75,36,18,.44-.45,1.22-1.53,0-9-1.44-8.79-2.84-17.33-9-27-5.18-8.13-10.79-12.45-18-18-7.39-5.69-14.55-11.2-18-9Z"/>
+  <path style="fill:none;stroke:#cb291f;stroke-width:4px;stroke-miterlimit:10" d="M933.36,774.3c.6-4.12,2.96-10.51,27-27,14.47-9.92,16.68-9.71,18-9,5.6,3.03,2.42,19.19,0,27-1.39,4.5-5.51,17.21-18,27-9.13,7.16-23.08,13.03-27,9-1.75-1.8-.29-4.32,0-18,.17-7.74-.3-6.96,0-9Z"/>
+  <path style="fill:none;stroke:#cb291f;stroke-width:4px;stroke-miterlimit:10" d="M933.36,727.68c.6-4.12,2.96-10.51,27-27,14.47-9.92,16.68-9.71,18-9,5.6,3.03,2.42,19.19,0,27-1.39,4.5-5.51,17.21-18,27-9.13,7.16-23.08,13.03-27,9-1.75-1.8-.29-4.32,0-18,.17-7.74-.3-6.96,0-9Z"/>
+  <path style="fill:none;stroke:#cb291f;stroke-width:4px;stroke-miterlimit:10" d="M933.36,675.3c.6-4.12,2.96-10.51,27-27,14.47-9.92,16.68-9.71,18-9,5.6,3.03,2.42,19.19,0,27-1.39,4.5-5.51,17.21-18,27-9.13,7.16-23.08,13.03-27,9-1.75-1.8-.29-4.32,0-18,.17-7.74-.3-6.96,0-9Z"/>
+  <path style="fill:none;stroke:#cb291f;stroke-width:4px;stroke-miterlimit:10" d="M912,657c2.25-3.93,5.59-10.1,9-18,5.03-11.64,6.32-18,9-18s3.97,6.36,9,18c3.41,7.9,6.75,14.07,9,18"/>
+</svg>
+      </div>
+      <div><strong>100% online</strong><span>Aprendé a tu ritmo, donde quieras</span></div>
+    </div>
+    <div class="feat">
+      <div class="feat-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="1209 504 468 441" width="52" height="52">
+  <ellipse style="fill:none;stroke:#ca2a20;stroke-width:4px;stroke-miterlimit:10" cx="1443" cy="670.5" rx="45" ry="40.5"/>
+  <path style="fill:none;stroke:#ca2a20;stroke-width:4px;stroke-miterlimit:10" d="M1398,819c-17.62-36.54-6.71-75.72,18.91-90.9,15.96-9.45,37.81-9.71,54,0,25.3,15.16,35.85,54.07,18,90"/>
+</svg>
+      </div>
+      <div><strong>Recetas probadas</strong><span>Testeadas por Ale y su equipo</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- COURSES -->
+<section class="courses-sec">
+  <div style="text-align:center;margin-bottom:40px">
+    <p style="font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--red);margin-bottom:6px">Nuestros cursos</p>
+    <h2 class="section-title" style="margin-bottom:0">Encontrá el curso ideal para vos</h2>
+  </div>
+    <div class="courses-grid">
+    <div class="course-card">
+      <h3>Pan Sin Gluten</h3>
+      <p>Panes esponjosos y sabrosos sin gluten. Las técnicas base que te van a cambiar la vida.</p>
+      <div class="price">$15.000</div>
+      <a href="curso-pan-sin-gluten.html" class="btn btn-red btn-full">Ver curso</a>
+    </div>
+    <div class="course-card">
+      <h3>Medialunas</h3>
+      <p>El secreto de las medialunas hojaldradas y perfectas sin gluten.</p>
+      <div class="price">$15.000</div>
+      <a href="curso-medialunas.html" class="btn btn-red btn-full">Ver curso</a>
+    </div>
+    <div class="course-card">
+      <h3>Donuts y Pretzels</h3>
+      <p>Dos clásicos de Nueva York adaptados al mundo sin gluten. Esponjosos e irresistibles.</p>
+      <div class="price">$15.000</div>
+      <a href="curso-donuts-pretzels.html" class="btn btn-red btn-full">Ver curso</a>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:32px">
+    <a href="cursos.html" class="btn btn-outline">Ver todos los cursos</a>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <h2>Lo que dicen nuestros alumnos</h2>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="stars">
+        <svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1l1.9 3.8 4.2.6-3 3 .7 4.2L8 10.5l-3.8 2.1.7-4.2-3-3 4.2-.6z" fill="#FFD700"/></svg>
+        <svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1l1.9 3.8 4.2.6-3 3 .7 4.2L8 10.5l-3.8 2.1.7-4.2-3-3 4.2-.6z" fill="#FFD700"/></svg>
+        <svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1l1.9 3.8 4.2.6-3 3 .7 4.2L8 10.5l-3.8 2.1.7-4.2-3-3 4.2-.6z" fill="#FFD700"/></svg>
+        <svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1l1.9 3.8 4.2.6-3 3 .7 4.2L8 10.5l-3.8 2.1.7-4.2-3-3 4.2-.6z" fill="#FFD700"/></svg>
+        <svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1l1.9 3.8 4.2.6-3 3 .7 4.2L8 10.5l-3.8 2.1.7-4.2-3-3 4.2-.6z" fill="#FFD700"/></svg>
+      </div>
+      <p class="testi-text">"Gracias a los cursos de Ale pude profesionalizar mi emprendimiento. Ahora mis alfajores compiten con cualquier marca del mercado."</p>
+      <div class="testi-author"><strong>Valentina K.</strong><span>Emprendedora gastronómica · Rosario, Santa Fe</span></div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">
+        <svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1l1.9 3.8 4.2.6-3 3 .7 4.2L8 10.5l-3.8 2.1.7-4.2-3-3 4.2-.6z" fill="#FFD700"/></svg>
+        <svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1l1.9 3.8 4.2.6-3 3 .7 4.2L8 10.5l-3.8 2.1.7-4.2-3-3 4.2-.6z" fill="#FFD700"/></svg>
+        <svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1l1.9 3.8 4.2.6-3 3 .7 4.2L8 10.5l-3.8 2.1.7-4.2-3-3 4.2-.6z" fill="#FFD700"/></svg>
+        <svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1l1.9 3.8 4.2.6-3 3 .7 4.2L8 10.5l-3.8 2.1.7-4.2-3-3 4.2-.6z" fill="#FFD700"/></svg>
+        <svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1l1.9 3.8 4.2.6-3 3 .7 4.2L8 10.5l-3.8 2.1.7-4.2-3-3 4.2-.6z" fill="#FFD700"/></svg>
+      </div>
+      <p class="testi-text">"Nunca pensé que podría hacer pan sin gluten que de verdad sepa a pan. El curso de panadería cambió todo para mí y mi familia."</p>
+      <div class="testi-author"><strong>Marcos L.</strong><span>Celíaco · Buenos Aires</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-nl-banner">
+    <div class="footer-nl-card">
+      <div class="nl-card-left">
+        <p class="nl-eyebrow">✉ Newsletter semanal</p>
+        <h2>Recetas sin gluten<br>directo a tu mail</h2>
+        <p>Más de 12.000 personas ya reciben tips, recetas exclusivas y novedades cada semana. ¡Y es gratis!</p>
+      </div>
+      <div class="nl-card-right">
+        <form class="nl-big-form" onsubmit="return false">
+          <input type="email" placeholder="Tu email aquí..." required/>
+          <button type="submit" class="btn btn-red">Suscribirme gratis →</button>
+        </form>
+        <p class="nl-fine">Sin spam. Podés darte de baja cuando quieras.</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-col"><h5>Cursos</h5><ul><li><a href="cursos.html#panaderia">Panadería sin gluten</a></li><li><a href="cursos.html#reposteria">Repostería</a></li><li><a href="cursos.html">Todos los cursos →</a></li></ul></div>
+      <div class="footer-col">
+        <h5>Info</h5>
+        <ul>
+          <li><a href="sobre-ale.html">Sobre Ale</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-brand">
+        <img src="logo-footer.png" height="84" alt="Cursos de Cocina Sin Gluten" style="width:auto;display:block">
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram" id="footer-ig">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="26" height="26">
+              <rect x="2" y="2" width="20" height="20" rx="6" stroke="#ebdcc6" stroke-width="1.8" fill="none"/>
+              <circle cx="12" cy="12" r="4.2" stroke="#ebdcc6" stroke-width="1.8" fill="none"/>
+              <circle cx="17.2" cy="6.8" r="1.1" fill="#ebdcc6"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="Facebook" id="footer-fb">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="26" height="26">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" stroke="#ebdcc6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+          </a>
+        </div>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Cursos de Cocina Sin Gluten · Ale Temporini · Todos los derechos reservados.</div>
+</footer>
+
+<a href="https://wa.me/549XXXXXXXXXX" class="wa-btn" aria-label="WhatsApp" target="_blank">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+
+<!-- ADAPTIVE STAR CURSOR -->
+<div id="ax-cursor" style="position:fixed;top:0;left:0;pointer-events:none;z-index:999999;width:28px;height:28px;transform:translate(-50%,-50%);transition:opacity .15s;will-change:transform">
+  <svg id="ax-star" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28">
+    <path id="ax-star-outer" d="M14 2 L15.8 12.2 L26 14 L15.8 15.8 L14 26 L12.2 15.8 L2 14 L12.2 12.2 Z" fill="#be1622"/>
+    <circle id="ax-star-inner" cx="14" cy="14" r="2.2" fill="#ebdcc6"/>
+  </svg>
+</div>
+<script>
+(function(){
+  var cur = document.getElementById('ax-cursor');
+  var outer = document.getElementById('ax-star-outer');
+  var inner = document.getElementById('ax-star-inner');
+
+  function getBg(el){
+    var node = el;
+    while(node && node.nodeType === 1){
+      var bg = window.getComputedStyle(node).backgroundColor;
+      if(bg && bg !== 'rgba(0, 0, 0, 0)' && bg !== 'transparent') return bg;
+      node = node.parentElement;
+    }
+    return 'rgb(255,255,255)';
+  }
+
+  function luminance(rgb){
+    var m = rgb.match(/[\d.]+/g);
+    if(!m || m.length < 3) return 1;
+    return [+m[0],+m[1],+m[2]].reduce(function(acc,c,i){
+      var v = c/255;
+      v = v <= 0.03928 ? v/12.92 : Math.pow((v+0.055)/1.055,2.4);
+      return acc + v * [0.2126,0.7152,0.0722][i];
+    }, 0);
+  }
+
+  document.addEventListener('mousemove', function(e){
+    cur.style.left = e.clientX + 'px';
+    cur.style.top  = e.clientY + 'px';
+    cur.style.opacity = '1';
+    // hide cursor element so elementFromPoint sees what's under it
+    cur.style.visibility = 'hidden';
+    var el = document.elementFromPoint(e.clientX, e.clientY);
+    cur.style.visibility = 'visible';
+    if(!el) return;
+    var lum = luminance(getBg(el));
+    if(lum < 0.35){
+      // dark background → light star
+      outer.setAttribute('fill','#ffffff');
+      inner.setAttribute('fill','rgba(190,22,34,.6)');
+    } else if(lum < 0.70){
+      // mid tone (cream) → red star
+      outer.setAttribute('fill','#be1622');
+      inner.setAttribute('fill','#ebdcc6');
+    } else {
+      // light background → red star
+      outer.setAttribute('fill','#be1622');
+      inner.setAttribute('fill','#ebdcc6');
+    }
+  });
+
+  document.addEventListener('mouseleave', function(){ cur.style.opacity='0'; });
+})();
+</script>
+<script>
+/* Active nav indicator */
+(function(){
+  var page = (window.location.pathname.split('/').pop()||'index.html').split('?')[0];
+  document.querySelectorAll('.nav-links a, .mobile-menu a').forEach(function(a){
+    var href = (a.getAttribute('href')||'').split('#')[0].split('?')[0];
+    if(!href) return;
+    var match = (href === page) ||
+      (href === 'cursos.html' && (page.startsWith('curso') || page.startsWith('pack')));
+    if(match) a.classList.add('active');
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Preguntas Frecuentes – Cursos de Cocina Sin Gluten</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <style>
+.faq-hero { background:var(--red); padding:80px 32px 72px; text-align:center; position:relative; overflow:hidden; }
+
+.faq-hero h1 { font-size:clamp(36px,6vw,72px); color:var(--cream); margin-bottom:12px; }
+.faq-hero p { font-size:16px; color:rgba(235,220,198,.8); max-width:500px; margin:0 auto; }
+.faq-body { background:var(--cream); padding:80px 32px 100px; }
+.faq-inner { max-width:760px; margin:0 auto; }
+.faq-group { margin-bottom:56px; }
+.faq-group-title { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.14em; color:var(--red); margin-bottom:20px; opacity:.7; }
+.faq-item { background:var(--white); border:1.5px solid rgba(190,22,34,.15); border-radius:14px; margin-bottom:12px; overflow:hidden; }
+.faq-q { width:100%; background:none; border:none; text-align:left; padding:22px 24px; font-family:var(--font-heading); font-size:17px; font-weight:700; color:var(--text); display:flex; justify-content:space-between; align-items:center; gap:16px; transition:color .2s; }
+.faq-q:hover { color:var(--red); }
+.faq-q .faq-icon { font-size:20px; color:var(--red); flex-shrink:0; transition:transform .3s; line-height:1; }
+.faq-item.open .faq-icon { transform:rotate(45deg); }
+.faq-a { max-height:0; overflow:hidden; transition:max-height .4s ease, padding .3s; }
+.faq-item.open .faq-a { max-height:600px; }
+.faq-a-inner { padding:0 24px 22px; font-size:14px; color:var(--text-soft); line-height:1.8; border-top:1px solid rgba(190,22,34,.08); margin-top:0; padding-top:16px; }
+.faq-a-inner ul { margin:12px 0 0 0; list-style:none; display:flex; flex-direction:column; gap:6px; }
+.faq-a-inner li { display:flex; gap:8px; align-items:flex-start; }
+.faq-a-inner li::before { content:"✦"; color:var(--red); font-size:9px; flex-shrink:0; margin-top:5px; }
+.faq-cta { text-align:center; margin-top:64px; padding:48px 32px; background:var(--red); border-radius:20px; }
+.faq-cta h2 { color:var(--cream); font-size:clamp(22px,3vw,34px); margin-bottom:12px; }
+.faq-cta p { color:rgba(235,220,198,.8); font-size:15px; margin-bottom:28px; }
+@media(max-width:600px){ .faq-q{ font-size:15px; padding:18px 18px; } .faq-a-inner{ padding:0 18px 18px; padding-top:14px; } }
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="Inicio"><img src="logo-nav.png" height="76" alt="Cursos de Cocina Sin Gluten" style="width:auto;display:block"></a>
+    <nav class="nav-links">
+      <a href="cursos.html">Cursos</a>
+      <a href="sobre-ale.html">Sobre Ale</a>
+      <a href="blog.html">Blog</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="ingresar.html">Ingresar</a>
+      <a href="registrarse.html">Registrarse</a>
+    </nav>
+    <a href="landing.html" class="btn btn-red nav-cta">Empezá hoy</a>
+    <button class="hamburger" onclick="this.classList.toggle('open');document.getElementById('mobileMenu').classList.toggle('open')" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu">
+    <a href="cursos.html">Cursos</a>
+    <a href="sobre-ale.html">Sobre Ale</a>
+    <a href="blog.html">Blog</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="ingresar.html">Ingresar</a>
+    <a href="registrarse.html">Registrarse</a>
+    <a href="landing.html" class="btn btn-red">Empezá hoy</a>
+  </nav>
+</header>
+
+<section class="faq-hero">
+  <h1>Preguntas frecuentes</h1>
+  <p>Todo lo que necesitás saber antes de empezar tu curso sin gluten.</p>
+</section>
+
+<section class="faq-body">
+  <div class="faq-inner">
+
+    <div class="faq-group">
+      <p class="faq-group-title">Sobre los cursos</p>
+
+      <div class="faq-item">
+        <button class="faq-q">¿Cómo es la modalidad online?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          El curso comienza ahora y nunca termina. Es completamente a tu propio ritmo: vos decidís cuándo empezás y cuándo terminás. Una vez inscripta, tenés acceso ilimitado de por vida desde cualquier dispositivo: celular, tablet o computadora.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">¿Tengo que tener conocimientos previos de cocina?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          ¡No! Explicamos todo desde cero: ingredientes, técnicas y paso a paso. Te vas a sorprender con los resultados desde la primera clase. Los cursos están diseñados para que cualquier persona pueda cocinar sin gluten con confianza.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">¿A quién están orientados los cursos?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          A todas las personas. Celíacos, intolerantes al gluten, personas que eligen mantener una dieta libre de gluten, cocineros que quieren entrar en el mundo sin gluten y curiosos son bienvenidos. No importa tu nivel ni tu experiencia previa.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">¿Qué pasa si tengo dudas con alguna receta?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          Todos los módulos tienen la posibilidad de dejar un comentario que contestamos a la brevedad. ¡Queremos, tanto como vos, que las recetas sean un éxito! También podés contactarnos por WhatsApp o correo en cualquier momento.
+        </div></div>
+      </div>
+    </div>
+
+    <div class="faq-group">
+      <p class="faq-group-title">Pagos y precios</p>
+
+      <div class="faq-item">
+        <button class="faq-q">¿Cuáles son los medios de pago en Argentina?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          Podés pagar con:
+          <ul>
+            <li>Tarjeta de crédito (en 1, 3 o 6 cuotas sin interés)</li>
+            <li>Tarjeta de débito</li>
+            <li>Mercado Pago</li>
+            <li>Rapipago o Pago Fácil</li>
+            <li>Transferencia bancaria</li>
+          </ul>
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">¿Puedo pagar en dólares u otras monedas?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          Sí. Los medios de pago en USD son tarjeta de crédito, débito o PayPal. También contamos con opciones en pesos chilenos, uruguayos, colombianos, soles peruanos, pesos mexicanos y euros. Chateá con nosotros por WhatsApp y te ofrecemos la mejor alternativa.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">¿Qué incluye cada curso?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          Todos los cursos incluyen:
+          <ul>
+            <li>Videos paso a paso de alta calidad</li>
+            <li>Recetas descargables en PDF</li>
+            <li>Acceso de por vida desde cualquier dispositivo</li>
+            <li>Soporte de Ale y su equipo ante dudas</li>
+            <li>Certificado de finalización</li>
+          </ul>
+        </div></div>
+      </div>
+    </div>
+
+    <div class="faq-cta">
+      <h2>¿Todavía tenés dudas?</h2>
+      <p>Escribinos por WhatsApp y te respondemos al instante.</p>
+      <a href="https://wa.me/549XXXXXXXXXX" class="btn" style="background:#fff;color:var(--red);font-weight:700;font-size:16px;padding:16px 36px;border-radius:50px;box-shadow:0 4px 20px rgba(0,0,0,.15)">Escribir por WhatsApp</a>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-nl-banner">
+    <div class="footer-nl-card">
+      <div class="nl-card-left">
+        <p class="nl-eyebrow">✉ Newsletter semanal</p>
+        <h2>Recetas sin gluten<br>directo a tu mail</h2>
+        <p>Más de 12.000 personas ya reciben tips, recetas exclusivas y novedades cada semana. ¡Y es gratis!</p>
+      </div>
+      <div class="nl-card-right">
+        <form class="nl-big-form" onsubmit="return false">
+          <input type="email" placeholder="Tu email aquí..." required/>
+          <button type="submit" class="btn btn-red">Suscribirme gratis →</button>
+        </form>
+        <p class="nl-fine">Sin spam. Podés darte de baja cuando quieras.</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-col"><h5>Cursos</h5><ul><li><a href="cursos.html#panaderia">Panadería sin gluten</a></li><li><a href="cursos.html#reposteria">Repostería</a></li><li><a href="cursos.html">Todos los cursos →</a></li></ul></div>
+      <div class="footer-col"><h5>Info</h5><ul><li><a href="sobre-ale.html">Sobre Ale</a></li><li><a href="blog.html">Blog</a></li><li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+      <div class="footer-brand">
+        <img src="logo-footer.png" height="84" alt="Cursos de Cocina Sin Gluten" style="width:auto;display:block">
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram" id="footer-ig">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="26" height="26">
+              <rect x="2" y="2" width="20" height="20" rx="6" stroke="#ebdcc6" stroke-width="1.8" fill="none"/>
+              <circle cx="12" cy="12" r="4.2" stroke="#ebdcc6" stroke-width="1.8" fill="none"/>
+              <circle cx="17.2" cy="6.8" r="1.1" fill="#ebdcc6"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="Facebook" id="footer-fb">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="26" height="26">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" stroke="#ebdcc6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+          </a>
+        </div>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Cursos de Cocina Sin Gluten · Ale Temporini · Todos los derechos reservados.</div>
+</footer>
+
+
+<script>
+document.querySelectorAll('.faq-q').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var item = this.closest('.faq-item');
+    var wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+    if(!wasOpen) item.classList.add('open');
+  });
+});
+</script>
+
+<!-- ADAPTIVE STAR CURSOR -->
+<div id="ax-cursor" style="position:fixed;top:0;left:0;pointer-events:none;z-index:999999;width:28px;height:28px;transform:translate(-50%,-50%);transition:opacity .15s;will-change:transform">
+  <svg id="ax-star" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28">
+    <path id="ax-star-outer" d="M14 2 L15.8 12.2 L26 14 L15.8 15.8 L14 26 L12.2 15.8 L2 14 L12.2 12.2 Z" fill="#be1622"/>
+    <circle id="ax-star-inner" cx="14" cy="14" r="2.2" fill="#ebdcc6"/>
+  </svg>
+</div>
+<script>
+(function(){
+  var cur = document.getElementById('ax-cursor');
+  var outer = document.getElementById('ax-star-outer');
+  var inner = document.getElementById('ax-star-inner');
+
+  function getBg(el){
+    var node = el;
+    while(node && node.nodeType === 1){
+      var bg = window.getComputedStyle(node).backgroundColor;
+      if(bg && bg !== 'rgba(0, 0, 0, 0)' && bg !== 'transparent') return bg;
+      node = node.parentElement;
+    }
+    return 'rgb(255,255,255)';
+  }
+
+  function luminance(rgb){
+    var m = rgb.match(/[\d.]+/g);
+    if(!m || m.length < 3) return 1;
+    return [+m[0],+m[1],+m[2]].reduce(function(acc,c,i){
+      var v = c/255;
+      v = v <= 0.03928 ? v/12.92 : Math.pow((v+0.055)/1.055,2.4);
+      return acc + v * [0.2126,0.7152,0.0722][i];
+    }, 0);
+  }
+
+  document.addEventListener('mousemove', function(e){
+    cur.style.left = e.clientX + 'px';
+    cur.style.top  = e.clientY + 'px';
+    cur.style.opacity = '1';
+    // hide cursor element so elementFromPoint sees what's under it
+    cur.style.visibility = 'hidden';
+    var el = document.elementFromPoint(e.clientX, e.clientY);
+    cur.style.visibility = 'visible';
+    if(!el) return;
+    var lum = luminance(getBg(el));
+    if(lum < 0.35){
+      // dark background → light star
+      outer.setAttribute('fill','#ffffff');
+      inner.setAttribute('fill','rgba(190,22,34,.6)');
+    } else if(lum < 0.70){
+      // mid tone (cream) → red star
+      outer.setAttribute('fill','#be1622');
+      inner.setAttribute('fill','#ebdcc6');
+    } else {
+      // light background → red star
+      outer.setAttribute('fill','#be1622');
+      inner.setAttribute('fill','#ebdcc6');
+    }
+  });
+
+  document.addEventListener('mouseleave', function(){ cur.style.opacity='0'; });
+})();
+</script>
+<script>
+/* Active nav indicator */
+(function(){
+  var page = (window.location.pathname.split('/').pop()||'index.html').split('?')[0];
+  document.querySelectorAll('.nav-links a, .mobile-menu a').forEach(function(a){
+    var href = (a.getAttribute('href')||'').split('#')[0].split('?')[0];
+    if(!href) return;
+    var match = (href === page) ||
+      (href === 'cursos.html' && (page.startsWith('curso') || page.startsWith('pack')));
+    if(match) a.classList.add('active');
+  });
+})();
+</script>
+</body>
+</html>

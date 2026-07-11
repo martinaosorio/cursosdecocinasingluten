@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Blog – Ale Temporini</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <style>
+.blog-hero {
+  background: var(--cream);
+  padding: 80px 32px 80px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.blog-hero::before {
+  content: "✦  ✦  ✦  ✦  ✦  ✦  ✦  ✦  ✦  ✦  ✦  ✦";
+  position: absolute;
+  top: 20px; left: 0; right: 0;
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: .5em;
+  color: rgba(190,22,34,.2);
+  pointer-events: none;
+}
+.blog-hero h1 { font-size: clamp(38px,6vw,72px); color: var(--red); }
+.blog-body {
+  background: var(--cream);
+  padding: 72px 32px;
+  position: relative;
+  overflow: hidden;
+}
+.blog-body::before {
+  content: "✦  ✦  ✦  ✦  ✦  ✦  ✦  ✦  ✦  ✦  ✦  ✦";
+  position: absolute;
+  top: 20px; left: 0; right: 0;
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: .5em;
+  color: rgba(190,22,34,.12);
+  pointer-events: none;
+}
+.blog-inner { max-width: 1000px; margin: 0 auto; }
+.blog-featured { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin-bottom: 64px; align-items: start; }
+.blog-featured-img { border-radius: 12px; overflow: hidden; }
+.blog-featured-img img { width: 100%; height: 340px; object-fit: cover; }
+.blog-featured-text h2 { font-size: clamp(20px,2.5vw,28px); color: var(--red); margin-bottom: 14px; line-height: 1.3; }
+.blog-featured-text p { font-size: 14px; color: var(--text-soft); line-height: 1.8; margin-bottom: 20px; }
+.blog-featured-text .date { font-size: 12px; color: var(--text-soft); margin-bottom: 10px; text-transform: uppercase; letter-spacing:.05em; }
+.blog-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 28px; }
+.blog-card { border-radius: 12px; overflow: hidden; border: 1.5px solid var(--cream-2); }
+.blog-card img { width: 100%; height: 200px; object-fit: cover; }
+.blog-card-body { padding: 20px; }
+.blog-card-body h3 { font-size: 17px; color: var(--red); margin-bottom: 8px; line-height: 1.35; }
+.blog-card-body p { font-size: 13px; color: var(--text-soft); line-height: 1.65; margin-bottom: 14px; }
+.blog-cta { text-align: center; margin-top: 48px; }
+@media(max-width:768px){
+  .blog-featured{ grid-template-columns:1fr; }
+  .blog-featured-img img{ height:240px; }
+  .blog-grid{ grid-template-columns:1fr; }
+}
+</style>
+</head>
+<body><header class="site-header">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="Inicio"><img src="logo-nav.png" height="76" alt="Cursos de Cocina Sin Gluten" style="width:auto;display:block"></a>
+    <nav class="nav-links">
+      <a href="cursos.html">Cursos</a>
+      <a href="sobre-ale.html">Sobre Ale</a>
+      <a href="blog.html">Blog</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="ingresar.html">Ingresar</a>
+      <a href="registrarse.html">Registrarse</a>
+    </nav>
+    <a href="landing.html" class="btn btn-red nav-cta">Empezá hoy</a>
+    <button class="hamburger" onclick="this.classList.toggle('open');document.getElementById('mobileMenu').classList.toggle('open')" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu">
+    <a href="cursos.html">Cursos</a>
+    <a href="sobre-ale.html">Sobre Ale</a>
+    <a href="blog.html">Blog</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="ingresar.html">Ingresar</a>
+    <a href="registrarse.html">Registrarse</a>
+    <a href="landing.html" class="btn btn-red">Empezá hoy</a>
+  </nav>
+</header>
+<section class="blog-hero"><h1>Blog</h1></section>
+<section class="blog-body">
+  <div class="blog-inner">
+    <div class="blog-featured">
+      <div class="blog-featured-img">
+        <img src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?w=800&q=80" alt="Pan sin gluten"/>
+      </div>
+      <div class="blog-featured-text">
+        <p class="date">12 de junio, 2026 · Artículo destacado</p>
+        <h2>Cómo lograr la masa perfecta de pan sin gluten: 3 errores que cometés sin saberlo</h2>
+        <p>La textura del pan sin gluten es uno de los mayores desafíos. En este artículo te cuento los 3 errores más comunes que cometen quienes empiezan, y cómo evitarlos para lograr un pan esponjoso, con corteza dorada y sabor increíble.</p>
+        <a href="blog-pan-sin-gluten.html" class="btn btn-red">Leer artículo</a>
+      </div>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card">
+        <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=600&q=80" alt="Alfajores"/>
+        <div class="blog-card-body">
+          <h3>Los mejores sustitutos de harina de trigo para repostería</h3>
+          <p>Maicena, almidón de mandioca, harina de arroz: cuál usar según el resultado que buscás.</p>
+          <a href="blog-sustitutos-harina.html" class="btn btn-outline btn-sm">Leer más</a>
+        </div>
+      </div>
+      <div class="blog-card">
+        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Cocina sin gluten"/>
+        <div class="blog-card-body">
+          <h3>Cómo armar un menú sin gluten para tu restaurante sin perder clientes</h3>
+          <p>Consejos prácticos para incorporar opciones sin gluten que sean rentables y deliciosas.</p>
+          <a href="blog-menu-restaurante-sin-gluten.html" class="btn btn-outline btn-sm">Leer más</a>
+        </div>
+      </div>
+    </div>
+    <div class="blog-cta">
+      <a href="#" class="btn btn-outline">Ver más artículos</a>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="footer-nl-banner">
+    <div class="footer-nl-card">
+      <div class="nl-card-left">
+        <p class="nl-eyebrow">✉ Newsletter semanal</p>
+        <h2>Recetas sin gluten<br>directo a tu mail</h2>
+        <p>Más de 12.000 personas ya reciben tips, recetas exclusivas y novedades cada semana. ¡Y es gratis!</p>
+      </div>
+      <div class="nl-card-right">
+        <form class="nl-big-form" onsubmit="return false">
+          <input type="email" placeholder="Tu email aquí..." required/>
+          <button type="submit" class="btn btn-red">Suscribirme gratis →</button>
+        </form>
+        <p class="nl-fine">Sin spam. Podés darte de baja cuando quieras.</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-col"><h5>Cursos</h5><ul><li><a href="cursos.html#panaderia">Panadería sin gluten</a></li><li><a href="cursos.html#reposteria">Repostería</a></li><li><a href="cursos.html">Todos los cursos →</a></li></ul></div>
+      <div class="footer-col"><h5>Info</h5><ul><li><a href="sobre-ale.html">Sobre Ale</a></li><li><a href="blog.html">Blog</a></li><li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+      <div class="footer-brand">
+        <img src="logo-footer.png" height="84" alt="Cursos de Cocina Sin Gluten" style="width:auto;display:block">
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram" id="footer-ig">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="26" height="26">
+              <rect x="2" y="2" width="20" height="20" rx="6" stroke="#ebdcc6" stroke-width="1.8" fill="none"/>
+              <circle cx="12" cy="12" r="4.2" stroke="#ebdcc6" stroke-width="1.8" fill="none"/>
+              <circle cx="17.2" cy="6.8" r="1.1" fill="#ebdcc6"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="Facebook" id="footer-fb">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="26" height="26">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" stroke="#ebdcc6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+          </a>
+        </div>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Cursos de Cocina Sin Gluten · Ale Temporini · Todos los derechos reservados.</div>
+</footer><a href="https://wa.me/549XXXXXXXXXX" class="wa-btn" aria-label="WhatsApp" target="_blank">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+<!-- ADAPTIVE STAR CURSOR -->
+<div id="ax-cursor" style="position:fixed;top:0;left:0;pointer-events:none;z-index:999999;width:28px;height:28px;transform:translate(-50%,-50%);transition:opacity .15s;will-change:transform">
+  <svg id="ax-star" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28">
+    <path id="ax-star-outer" d="M14 2 L15.8 12.2 L26 14 L15.8 15.8 L14 26 L12.2 15.8 L2 14 L12.2 12.2 Z" fill="#be1622"/>
+    <circle id="ax-star-inner" cx="14" cy="14" r="2.2" fill="#ebdcc6"/>
+  </svg>
+</div>
+<script>
+(function(){
+  var cur = document.getElementById('ax-cursor');
+  var outer = document.getElementById('ax-star-outer');
+  var inner = document.getElementById('ax-star-inner');
+
+  function getBg(el){
+    var node = el;
+    while(node && node.nodeType === 1){
+      var bg = window.getComputedStyle(node).backgroundColor;
+      if(bg && bg !== 'rgba(0, 0, 0, 0)' && bg !== 'transparent') return bg;
+      node = node.parentElement;
+    }
+    return 'rgb(255,255,255)';
+  }
+
+  function luminance(rgb){
+    var m = rgb.match(/[\d.]+/g);
+    if(!m || m.length < 3) return 1;
+    return [+m[0],+m[1],+m[2]].reduce(function(acc,c,i){
+      var v = c/255;
+      v = v <= 0.03928 ? v/12.92 : Math.pow((v+0.055)/1.055,2.4);
+      return acc + v * [0.2126,0.7152,0.0722][i];
+    }, 0);
+  }
+
+  document.addEventListener('mousemove', function(e){
+    cur.style.left = e.clientX + 'px';
+    cur.style.top  = e.clientY + 'px';
+    cur.style.opacity = '1';
+    // hide cursor element so elementFromPoint sees what's under it
+    cur.style.visibility = 'hidden';
+    var el = document.elementFromPoint(e.clientX, e.clientY);
+    cur.style.visibility = 'visible';
+    if(!el) return;
+    var lum = luminance(getBg(el));
+    if(lum < 0.35){
+      // dark background → light star
+      outer.setAttribute('fill','#ffffff');
+      inner.setAttribute('fill','rgba(190,22,34,.6)');
+    } else if(lum < 0.70){
+      // mid tone (cream) → red star
+      outer.setAttribute('fill','#be1622');
+      inner.setAttribute('fill','#ebdcc6');
+    } else {
+      // light background → red star
+      outer.setAttribute('fill','#be1622');
+      inner.setAttribute('fill','#ebdcc6');
+    }
+  });
+
+  document.addEventListener('mouseleave', function(){ cur.style.opacity='0'; });
+})();
+</script>
+<script>
+/* Active nav indicator */
+(function(){
+  var page = (window.location.pathname.split('/').pop()||'index.html').split('?')[0];
+  document.querySelectorAll('.nav-links a, .mobile-menu a').forEach(function(a){
+    var href = (a.getAttribute('href')||'').split('#')[0].split('?')[0];
+    if(!href) return;
+    var match = (href === page) ||
+      (href === 'cursos.html' && (page.startsWith('curso') || page.startsWith('pack')));
+    if(match) a.classList.add('active');
+  });
+})();
+</script>
+</body>
+</html>
